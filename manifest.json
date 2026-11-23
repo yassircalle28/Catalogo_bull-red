@@ -1,0 +1,17 @@
+{
+  "name": "BULL-RED Sports Nutrition",
+  "short_name": "BULL-RED",
+  "description": "Catálogo de suplementos deportivos",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d0d11",
+  "theme_color": "#e50920",
+  "icons": [
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
